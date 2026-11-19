@@ -1,7 +1,7 @@
 return {
   'nvim-telescope/telescope.nvim', tag = '0.1.8', dependencies = { 'nvim-lua/plenary.nvim' },
   { 'rose-pine/neovim', name = 'rose-pine' },
-  { 'nvim-treesitter/nvim-treesitter', build = ':TSUpdate' },
+  { 'nvim-treesitter/nvim-treesitter', branch = 'main', lazy = false, build = ':TSUpdate' },
   { 'mbbill/undotree' },
   {'hrsh7th/cmp-nvim-lsp'},
   {'hrsh7th/nvim-cmp'},
@@ -22,6 +22,8 @@ return {
   },
   { 'nvim-tree/nvim-tree.lua' },
   'tpope/vim-fugitive',
+  { 'lewis6991/gitsigns.nvim' },
+  { 'sindrets/diffview.nvim' },
   {
     "ThePrimeagen/harpoon",
     branch = "harpoon2",

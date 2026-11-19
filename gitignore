@@ -9,3 +9,5 @@ rerun.txt
 tmp/**/*
 !tmp/cache/.keep
 *.pyc
+
+**/.claude/settings.local.json

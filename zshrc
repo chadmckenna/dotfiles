@@ -59,3 +59,14 @@ export PATH="$PATH:$HOME/.rvm/bin"
 
 
 . "$HOME/.cargo/env"
+
+# pnpm
+export PNPM_HOME="/Users/chad/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
+
+# opencode
+export PATH=/Users/chad/.opencode/bin:$PATH
