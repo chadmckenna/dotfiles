@@ -58,7 +58,6 @@ export PATH="$PATH:$HOME/.rvm/bin"
 [ -f ~/.fzfrc ] && source ~/.fzfrc
 
 
-. "$HOME/.cargo/env"
 
 # pnpm
 export PNPM_HOME="/Users/chad/Library/pnpm"
@@ -69,4 +68,4 @@ esac
 # pnpm end
 
 # opencode
-export PATH=/Users/chad/.opencode/bin:$PATH
+export PATH="$HOME/.opencode/bin:$PATH"
