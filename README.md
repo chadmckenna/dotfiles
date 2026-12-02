@@ -68,7 +68,6 @@ Make your own customizations
 Put your customizations in dotfiles appended with `.local`:
 
 * `~/.aliases.local`
-* `~/.git_template.local/*`
 * `~/.gitconfig.local`
 * `~/.gvimrc.local`
 * `~/.psqlrc.local` (we supply a blank `.psqlrc.local` to prevent `psql` from
@@ -100,9 +99,6 @@ Your `~/.vimrc.local` might look like this:
     colorscheme github
     highlight NonText guibg=#060606
     highlight Folded  guibg=#0A0A0A guifg=#9090D0
-
-To extend your `git` hooks, create executable scripts in
-`~/.git_template.local/hooks/*` files.
 
 Your `~/.zshrc.local` might look like this:
 
@@ -196,9 +192,6 @@ configuration:
 * Adds a `merge-branch` alias to merge feature branches into master.
 * Adds an `up` alias to fetch and rebase `origin/master` into the feature
   branch. Use `git up -i` for interactive rebases.
-* Adds `post-{checkout,commit,merge}` hooks to re-index your ctags.
-* Adds `pre-commit` and `prepare-commit-msg` stubs that delegate to your local
-  config.
 
 [Ruby](https://www.ruby-lang.org/en/) configuration:
 
